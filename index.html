@@ -1,0 +1,52 @@
+// Arithmetic Operations in JavaScript
+
+// Basic Operations
+function add(a, b) {
+    return a + b;
+}
+
+function subtract(a, b) {
+    return a - b;
+}
+
+function multiply(a, b) {
+    return a * b;
+}
+
+function divide(a, b) {
+    if (b === 0) {
+        throw new Error('Division by zero not allowed.');
+    }
+    return a / b;
+}
+
+// Calculator Function
+function calculator(operator, a, b) {
+    switch (operator) {
+        case '+':
+            return add(a, b);
+        case '-':
+            return subtract(a, b);
+        case '*':
+            return multiply(a, b);
+        case '/':
+            return divide(a, b);
+        default:
+            throw new Error('Invalid operator.');
+    }
+}
+
+// Advanced Calculations
+function power(base, exponent) {
+    return Math.pow(base, exponent);
+}
+
+function squareRoot(number) {
+    if (number < 0) {
+        throw new Error('Cannot compute square root of a negative number.');
+    }
+    return Math.sqrt(number);
+}
+
+// Exporting functions for use in other modules
+module.exports = { add, subtract, multiply, divide, calculator, power, squareRoot };
